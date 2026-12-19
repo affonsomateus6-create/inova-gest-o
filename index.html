@@ -250,6 +250,38 @@
     .bar-acts{gap:8px;}
     .wa{right:14px; bottom:92px;}
   }
+
+  /* ===== LOJA (destaque) ===== */
+  #loja{padding:28px 0 8px;}
+  .loja{position:relative; overflow:hidden; border-radius:36px; color:#fff; padding:60px 56px 56px;
+    background:radial-gradient(1200px 500px at 85% 10%, rgba(167,139,250,.55), transparent 60%), linear-gradient(135deg,#2B0F6B 0%,#4C1D95 45%,#6D28D9 100%);
+    display:grid; grid-template-columns:1.05fr .95fr; gap:34px; align-items:center; box-shadow:0 30px 70px -30px rgba(61,24,130,.6);}
+  .loja-novo{display:inline-flex; align-items:center; gap:8px; background:#F59E0B; color:#17102B; font-weight:700; font-size:13px; padding:7px 14px; border-radius:999px; margin-bottom:18px; font-family:'Space Grotesk',sans-serif; letter-spacing:.02em;}
+  .loja-novo i{width:8px; height:8px; border-radius:50%; background:#17102B; animation:lojapulse 1.6s ease-in-out infinite;}
+  @keyframes lojapulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.4}}
+  .loja h2{font-size:clamp(32px,4.6vw,52px); line-height:1.04; margin-bottom:16px; color:#fff;}
+  .loja h2 .hl2{background:linear-gradient(transparent 62%, rgba(245,158,11,.75) 62%); padding:0 4px; margin:0 -4px;}
+  .loja .lede2{font-size:17.5px; line-height:1.6; color:#E9DEFF; max-width:540px; margin-bottom:24px;}
+  .loja-steps{list-style:none; display:grid; gap:12px; margin-bottom:28px; max-width:540px;}
+  .loja-steps li{display:flex; gap:14px; align-items:flex-start; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18); border-radius:16px; padding:13px 16px;}
+  .loja-steps .n{flex:0 0 28px; height:28px; border-radius:50%; background:#fff; color:#5B21B6; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; font-family:'Space Grotesk',sans-serif;}
+  .loja-steps b{display:block; font-size:15.5px; color:#fff; margin-bottom:1px;}
+  .loja-steps span.s{font-size:14px; color:#D9C9FA; line-height:1.45;}
+  .loja-uses{font-size:13.5px; color:#CDBCF5; margin-bottom:22px;}
+  .loja-uses b{color:#fff; font-weight:600;}
+  .loja-acts{display:flex; gap:12px; flex-wrap:wrap;}
+  .loja .btn-white{background:#fff; color:#4C1D95;}
+  .loja .btn-white:hover{background:#F5F0FD;}
+  .loja .btn-ghostw{border:1.5px solid rgba(255,255,255,.55); color:#fff;}
+  .loja .btn-ghostw:hover{background:rgba(255,255,255,.12);}
+  .loja-vis{position:relative; display:flex; justify-content:center;}
+  .loja-svg{width:100%; max-width:470px; height:auto; overflow:visible;}
+  .loja-svg .fl{animation:lojafloat 5s ease-in-out infinite;}
+  .loja-svg .fl2{animation-delay:-1.6s;} .loja-svg .fl3{animation-delay:-3.2s;}
+  @keyframes lojafloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  .loja-cap{grid-column:1/-1; font-size:12px; color:#BBA6EE; margin-top:-8px;}
+  @media(max-width:900px){.loja{grid-template-columns:1fr; padding:40px 22px 36px; border-radius:28px; gap:26px;} .loja-vis{order:-1;} .loja-svg{max-width:380px;}}
+  @media(prefers-reduced-motion:reduce){.loja-svg .fl,.loja-novo i{animation:none;}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -277,6 +309,7 @@ src="https://www.facebook.com/tr?id=1131430303069866&ev=PageView&noscript=1"
     <div class="logo"><img src="data:image/png;base64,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" alt="">INOVA</div>
     <nav class="navlinks">
       <a href="#planos">Planos</a>
+      <a href="#loja">Loja</a>
       <a href="#pagamentos">Pagamentos</a>
       <a href="#recursos">Por dentro do app</a>
       <a href="#como-funciona">Como funciona</a>
@@ -389,6 +422,134 @@ src="https://www.facebook.com/tr?id=1131430303069866&ev=PageView&noscript=1"
           <li class="new"><span class="spark"></span>Orçamentos</li>
         </ul>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="loja">
+  <div class="wrap">
+    <div class="loja rv">
+      <div>
+        <div class="loja-novo"><i></i>NOVO NO INOVA</div>
+        <h2>Sua <span class="hl2">loja online</span> dentro do app.</h2>
+        <p class="lede2">Cadastrou o produto no estoque? Ele já aparece na sua loja. Mande o link ou deixe o QR Code no balcão e seu cliente vê tudo o que você tem, monta o carrinho e finaliza a compra pelo celular.</p>
+        <ul class="loja-steps">
+          <li><div class="n">1</div><div><b>Cadastrou, está na loja</b><span class="s">Todo produto do estoque entra na loja automaticamente, sem montar nada de novo.</span></div></li>
+          <li><div class="n">2</div><div><b>Link ou QR Code</b><span class="s">Envie o link para seus clientes ou deixe o QR Code na sua loja. É só escanear.</span></div></li>
+          <li><div class="n">3</div><div><b>Carrinho, pagamento e retirada ou entrega</b><span class="s">O cliente escolhe a forma de pagamento e define se vai retirar ou receber em casa.</span></div></li>
+        </ul>
+        <div class="loja-uses"><b>Serve para vender de tudo:</b> roupas, materiais de construção, bebidas, acessórios e o que mais você tiver no estoque.</div>
+        <div class="loja-acts">
+          <a href="#planos" class="btn btn-white" data-app>Testar grátis por 7 dias</a>
+          <a href="#planos" class="btn btn-ghostw">Ver planos</a>
+        </div>
+      </div>
+      <div class="loja-vis" aria-hidden="false"><svg class="loja-svg" viewBox="-45 0 545 500" role="img" aria-label="Ilustração: celular mostrando a loja online do INOVA com produtos, carrinho e QR Code" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#5B21B6"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#14062f" flood-opacity=".35"/></filter>
+  </defs>
+  <circle cx="230" cy="250" r="205" fill="#fff" opacity=".08"/>
+  <circle cx="230" cy="250" r="150" fill="#fff" opacity=".07"/>
+  <!-- phone -->
+  <g filter="url(#sh)">
+    <rect x="95" y="22" width="262" height="456" rx="38" fill="#17102B"/>
+    <rect x="103" y="30" width="246" height="440" rx="31" fill="#fff"/>
+    <rect x="198" y="38" width="56" height="9" rx="4.5" fill="#17102B"/>
+  </g>
+  <!-- store header -->
+  <rect x="103" y="30" width="246" height="92" rx="31" fill="url(#lg1)"/>
+  <rect x="103" y="80" width="246" height="42" fill="url(#lg1)"/>
+  <text x="121" y="76" fill="#fff" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="19">Sua Loja</text>
+  <text x="121" y="94" fill="#E2D3FF" font-family="Inter,sans-serif" font-size="10.5">Escolha, pague e retire ou receba</text>
+  <g transform="translate(300 56)"><circle cx="14" cy="14" r="17" fill="#fff" opacity=".18"/>
+    <path d="M6 7h3l2.4 11h10l2-8H11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="13" cy="22.5" r="1.6" fill="#fff"/><circle cx="20.5" cy="22.5" r="1.6" fill="#fff"/>
+    <circle cx="26" cy="2" r="8" fill="#F59E0B"/><text x="26" y="5.3" text-anchor="middle" fill="#17102B" font-family="Inter,sans-serif" font-weight="700" font-size="10">2</text></g>
+  <!-- search -->
+  <rect x="117" y="108" width="218" height="26" rx="13" fill="#fff"/>
+  <circle cx="133" cy="121" r="4.5" fill="none" stroke="#9A8FB5" stroke-width="1.8"/><path d="M136.5 124.5l4 4" stroke="#9A8FB5" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="147" y="125" fill="#9A8FB5" font-family="Inter,sans-serif" font-size="10.5">Buscar na loja</text>
+  <!-- chips -->
+  <g font-family="Inter,sans-serif" font-size="10" font-weight="600">
+    <rect x="117" y="146" width="44" height="20" rx="10" fill="#6D28D9"/><text x="139" y="159.5" text-anchor="middle" fill="#fff">Todos</text>
+    <rect x="167" y="146" width="52" height="20" rx="10" fill="#F5F0FD"/><text x="193" y="159.5" text-anchor="middle" fill="#6D28D9">Roupas</text>
+    <rect x="225" y="146" width="62" height="20" rx="10" fill="#F5F0FD"/><text x="256" y="159.5" text-anchor="middle" fill="#6D28D9">Materiais</text>
+    <rect x="293" y="146" width="40" height="20" rx="10" fill="#F5F0FD"/><text x="313" y="159.5" text-anchor="middle" fill="#6D28D9">Mais</text>
+  </g>
+  <!-- product cards -->
+  <g font-family="Inter,sans-serif">
+    <g transform="translate(117 178)">
+      <rect width="104" height="118" rx="14" fill="#F5F0FD"/>
+      <rect x="8" y="8" width="88" height="58" rx="10" fill="#E4E9FF"/>
+      <path d="M36 22l9-5c2 5 12 5 14 0l9 5 8 9-9 6v22H37V37l-9-6z" fill="#6D28D9"/>
+      <text x="10" y="82" font-size="11" font-weight="600" fill="#17102B">Camiseta</text>
+      <text x="10" y="96" font-size="11" font-weight="700" fill="#6D28D9">R$ 59,90</text>
+      <rect x="10" y="101" width="84" height="11" rx="5.5" fill="#6D28D9"/><text x="52" y="109.6" text-anchor="middle" font-size="7.5" font-weight="700" fill="#fff">ADICIONAR</text>
+    </g>
+    <g transform="translate(231 178)">
+      <rect width="104" height="118" rx="14" fill="#F5F0FD"/>
+      <rect x="8" y="8" width="88" height="58" rx="10" fill="#F7E8FF"/>
+      <rect x="34" y="20" width="36" height="38" rx="4" fill="#8B5CF6"/><rect x="34" y="20" width="36" height="9" rx="3" fill="#5B21B6"/><rect x="42" y="35" width="20" height="3" rx="1.5" fill="#fff" opacity=".8"/><rect x="42" y="42" width="14" height="3" rx="1.5" fill="#fff" opacity=".8"/>
+      <text x="10" y="82" font-size="11" font-weight="600" fill="#17102B">Tinta 18L</text>
+      <text x="10" y="96" font-size="11" font-weight="700" fill="#6D28D9">R$ 289,00</text>
+      <rect x="10" y="101" width="84" height="11" rx="5.5" fill="#6D28D9"/><text x="52" y="109.6" text-anchor="middle" font-size="7.5" font-weight="700" fill="#fff">ADICIONAR</text>
+    </g>
+    <g transform="translate(117 304)">
+      <rect width="104" height="70" rx="14" fill="#F5F0FD"/>
+      <rect x="8" y="8" width="38" height="54" rx="10" fill="#EFE7FF"/>
+      <path d="M17 44c0-6 6-9 11-9 4 0 8 2 12 3v8H17z" fill="#6D28D9"/><rect x="17" y="46" width="23" height="4" rx="2" fill="#17102B"/>
+      <text x="54" y="30" font-size="10.5" font-weight="600" fill="#17102B">Tênis</text>
+      <text x="54" y="44" font-size="10.5" font-weight="700" fill="#6D28D9">R$ 149,90</text>
+      <text x="54" y="58" font-size="8.5" fill="#6B6086">em estoque</text>
+    </g>
+    <g transform="translate(231 304)">
+      <rect width="104" height="70" rx="14" fill="#F5F0FD"/>
+      <rect x="8" y="8" width="38" height="54" rx="10" fill="#E4E9FF"/>
+      <rect x="15" y="22" width="24" height="26" rx="3" fill="#8B5CF6"/><path d="M15 22l12-9 12 9" fill="none" stroke="#5B21B6" stroke-width="3" stroke-linejoin="round"/>
+      <text x="54" y="30" font-size="10.5" font-weight="600" fill="#17102B">Cimento</text>
+      <text x="54" y="44" font-size="10.5" font-weight="700" fill="#6D28D9">R$ 38,00</text>
+      <text x="54" y="58" font-size="8.5" fill="#6B6086">em estoque</text>
+    </g>
+  </g>
+  <!-- bottom cart bar -->
+  <rect x="117" y="392" width="218" height="46" rx="16" fill="#17102B"/>
+  <text x="133" y="412" fill="#C9BCE8" font-family="Inter,sans-serif" font-size="9.5">2 itens no carrinho</text>
+  <text x="133" y="428" fill="#fff" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="15">R$ 348,90</text>
+  <rect x="247" y="400" width="80" height="30" rx="12" fill="#8B5CF6"/>
+  <text x="287" y="419" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-weight="700" font-size="11">Finalizar</text>
+  <rect x="190" y="452" width="72" height="5" rx="2.5" fill="#17102B" opacity=".25"/>
+
+  <!-- QR card -->
+  <g transform="translate(36 0)"><g class="fl fl1" filter="url(#sh)">
+    <rect x="312" y="206" width="136" height="170" rx="20" fill="#fff"/>
+    <g transform="translate(332 222) scale(4.8)" fill="#17102B" shape-rendering="crispEdges"><rect x="0" y="0" width="1.02" height="1.02"/><rect x="0" y="1" width="1.02" height="1.02"/><rect x="0" y="2" width="1.02" height="1.02"/><rect x="0" y="3" width="1.02" height="1.02"/><rect x="0" y="4" width="1.02" height="1.02"/><rect x="0" y="5" width="1.02" height="1.02"/><rect x="0" y="6" width="1.02" height="1.02"/><rect x="0" y="8" width="1.02" height="1.02"/><rect x="0" y="9" width="1.02" height="1.02"/><rect x="0" y="10" width="1.02" height="1.02"/><rect x="0" y="12" width="1.02" height="1.02"/><rect x="0" y="14" width="1.02" height="1.02"/><rect x="0" y="15" width="1.02" height="1.02"/><rect x="0" y="16" width="1.02" height="1.02"/><rect x="0" y="17" width="1.02" height="1.02"/><rect x="0" y="18" width="1.02" height="1.02"/><rect x="0" y="19" width="1.02" height="1.02"/><rect x="0" y="20" width="1.02" height="1.02"/><rect x="1" y="0" width="1.02" height="1.02"/><rect x="1" y="6" width="1.02" height="1.02"/><rect x="1" y="8" width="1.02" height="1.02"/><rect x="1" y="12" width="1.02" height="1.02"/><rect x="1" y="14" width="1.02" height="1.02"/><rect x="1" y="20" width="1.02" height="1.02"/><rect x="2" y="0" width="1.02" height="1.02"/><rect x="2" y="2" width="1.02" height="1.02"/><rect x="2" y="3" width="1.02" height="1.02"/><rect x="2" y="4" width="1.02" height="1.02"/><rect x="2" y="6" width="1.02" height="1.02"/><rect x="2" y="10" width="1.02" height="1.02"/><rect x="2" y="11" width="1.02" height="1.02"/><rect x="2" y="12" width="1.02" height="1.02"/><rect x="2" y="14" width="1.02" height="1.02"/><rect x="2" y="16" width="1.02" height="1.02"/><rect x="2" y="17" width="1.02" height="1.02"/><rect x="2" y="18" width="1.02" height="1.02"/><rect x="2" y="20" width="1.02" height="1.02"/><rect x="3" y="0" width="1.02" height="1.02"/><rect x="3" y="2" width="1.02" height="1.02"/><rect x="3" y="3" width="1.02" height="1.02"/><rect x="3" y="4" width="1.02" height="1.02"/><rect x="3" y="6" width="1.02" height="1.02"/><rect x="3" y="10" width="1.02" height="1.02"/><rect x="3" y="11" width="1.02" height="1.02"/><rect x="3" y="12" width="1.02" height="1.02"/><rect x="3" y="14" width="1.02" height="1.02"/><rect x="3" y="16" width="1.02" height="1.02"/><rect x="3" y="17" width="1.02" height="1.02"/><rect x="3" y="18" width="1.02" height="1.02"/><rect x="3" y="20" width="1.02" height="1.02"/><rect x="4" y="0" width="1.02" height="1.02"/><rect x="4" y="2" width="1.02" height="1.02"/><rect x="4" y="3" width="1.02" height="1.02"/><rect x="4" y="4" width="1.02" height="1.02"/><rect x="4" y="6" width="1.02" height="1.02"/><rect x="4" y="8" width="1.02" height="1.02"/><rect x="4" y="9" width="1.02" height="1.02"/><rect x="4" y="10" width="1.02" height="1.02"/><rect x="4" y="11" width="1.02" height="1.02"/><rect x="4" y="12" width="1.02" height="1.02"/><rect x="4" y="14" width="1.02" height="1.02"/><rect x="4" y="16" width="1.02" height="1.02"/><rect x="4" y="17" width="1.02" height="1.02"/><rect x="4" y="18" width="1.02" height="1.02"/><rect x="4" y="20" width="1.02" height="1.02"/><rect x="5" y="0" width="1.02" height="1.02"/><rect x="5" y="6" width="1.02" height="1.02"/><rect x="5" y="11" width="1.02" height="1.02"/><rect x="5" y="12" width="1.02" height="1.02"/><rect x="5" y="14" width="1.02" height="1.02"/><rect x="5" y="20" width="1.02" height="1.02"/><rect x="6" y="0" width="1.02" height="1.02"/><rect x="6" y="1" width="1.02" height="1.02"/><rect x="6" y="2" width="1.02" height="1.02"/><rect x="6" y="3" width="1.02" height="1.02"/><rect x="6" y="4" width="1.02" height="1.02"/><rect x="6" y="5" width="1.02" height="1.02"/><rect x="6" y="6" width="1.02" height="1.02"/><rect x="6" y="10" width="1.02" height="1.02"/><rect x="6" y="12" width="1.02" height="1.02"/><rect x="6" y="14" width="1.02" height="1.02"/><rect x="6" y="15" width="1.02" height="1.02"/><rect x="6" y="16" width="1.02" height="1.02"/><rect x="6" y="17" width="1.02" height="1.02"/><rect x="6" y="18" width="1.02" height="1.02"/><rect x="6" y="19" width="1.02" height="1.02"/><rect x="6" y="20" width="1.02" height="1.02"/><rect x="7" y="9" width="1.02" height="1.02"/><rect x="7" y="10" width="1.02" height="1.02"/><rect x="7" y="12" width="1.02" height="1.02"/><rect x="8" y="0" width="1.02" height="1.02"/><rect x="8" y="1" width="1.02" height="1.02"/><rect x="8" y="2" width="1.02" height="1.02"/><rect x="8" y="3" width="1.02" height="1.02"/><rect x="8" y="5" width="1.02" height="1.02"/><rect x="8" y="7" width="1.02" height="1.02"/><rect x="8" y="12" width="1.02" height="1.02"/><rect x="8" y="17" width="1.02" height="1.02"/><rect x="8" y="20" width="1.02" height="1.02"/><rect x="9" y="0" width="1.02" height="1.02"/><rect x="9" y="1" width="1.02" height="1.02"/><rect x="9" y="2" width="1.02" height="1.02"/><rect x="9" y="4" width="1.02" height="1.02"/><rect x="9" y="5" width="1.02" height="1.02"/><rect x="9" y="6" width="1.02" height="1.02"/><rect x="9" y="8" width="1.02" height="1.02"/><rect x="9" y="9" width="1.02" height="1.02"/><rect x="9" y="12" width="1.02" height="1.02"/><rect x="9" y="13" width="1.02" height="1.02"/><rect x="9" y="16" width="1.02" height="1.02"/><rect x="9" y="18" width="1.02" height="1.02"/><rect x="9" y="19" width="1.02" height="1.02"/><rect x="9" y="20" width="1.02" height="1.02"/><rect x="10" y="2" width="1.02" height="1.02"/><rect x="10" y="7" width="1.02" height="1.02"/><rect x="10" y="12" width="1.02" height="1.02"/><rect x="10" y="13" width="1.02" height="1.02"/><rect x="10" y="18" width="1.02" height="1.02"/><rect x="10" y="20" width="1.02" height="1.02"/><rect x="11" y="0" width="1.02" height="1.02"/><rect x="11" y="1" width="1.02" height="1.02"/><rect x="11" y="4" width="1.02" height="1.02"/><rect x="11" y="5" width="1.02" height="1.02"/><rect x="11" y="6" width="1.02" height="1.02"/><rect x="11" y="7" width="1.02" height="1.02"/><rect x="11" y="8" width="1.02" height="1.02"/><rect x="11" y="13" width="1.02" height="1.02"/><rect x="11" y="17" width="1.02" height="1.02"/><rect x="11" y="19" width="1.02" height="1.02"/><rect x="12" y="1" width="1.02" height="1.02"/><rect x="12" y="2" width="1.02" height="1.02"/><rect x="12" y="3" width="1.02" height="1.02"/><rect x="12" y="4" width="1.02" height="1.02"/><rect x="12" y="6" width="1.02" height="1.02"/><rect x="12" y="8" width="1.02" height="1.02"/><rect x="12" y="10" width="1.02" height="1.02"/><rect x="12" y="11" width="1.02" height="1.02"/><rect x="12" y="13" width="1.02" height="1.02"/><rect x="12" y="14" width="1.02" height="1.02"/><rect x="12" y="19" width="1.02" height="1.02"/><rect x="12" y="20" width="1.02" height="1.02"/><rect x="13" y="10" width="1.02" height="1.02"/><rect x="13" y="12" width="1.02" height="1.02"/><rect x="13" y="14" width="1.02" height="1.02"/><rect x="13" y="15" width="1.02" height="1.02"/><rect x="13" y="16" width="1.02" height="1.02"/><rect x="13" y="18" width="1.02" height="1.02"/><rect x="13" y="20" width="1.02" height="1.02"/><rect x="14" y="0" width="1.02" height="1.02"/><rect x="14" y="1" width="1.02" height="1.02"/><rect x="14" y="2" width="1.02" height="1.02"/><rect x="14" y="3" width="1.02" height="1.02"/><rect x="14" y="4" width="1.02" height="1.02"/><rect x="14" y="5" width="1.02" height="1.02"/><rect x="14" y="6" width="1.02" height="1.02"/><rect x="14" y="8" width="1.02" height="1.02"/><rect x="14" y="9" width="1.02" height="1.02"/><rect x="14" y="10" width="1.02" height="1.02"/><rect x="14" y="12" width="1.02" height="1.02"/><rect x="14" y="13" width="1.02" height="1.02"/><rect x="14" y="14" width="1.02" height="1.02"/><rect x="14" y="16" width="1.02" height="1.02"/><rect x="14" y="18" width="1.02" height="1.02"/><rect x="14" y="20" width="1.02" height="1.02"/><rect x="15" y="0" width="1.02" height="1.02"/><rect x="15" y="6" width="1.02" height="1.02"/><rect x="15" y="9" width="1.02" height="1.02"/><rect x="15" y="12" width="1.02" height="1.02"/><rect x="15" y="13" width="1.02" height="1.02"/><rect x="15" y="15" width="1.02" height="1.02"/><rect x="15" y="16" width="1.02" height="1.02"/><rect x="15" y="18" width="1.02" height="1.02"/><rect x="16" y="0" width="1.02" height="1.02"/><rect x="16" y="2" width="1.02" height="1.02"/><rect x="16" y="3" width="1.02" height="1.02"/><rect x="16" y="4" width="1.02" height="1.02"/><rect x="16" y="6" width="1.02" height="1.02"/><rect x="16" y="8" width="1.02" height="1.02"/><rect x="16" y="12" width="1.02" height="1.02"/><rect x="16" y="15" width="1.02" height="1.02"/><rect x="16" y="16" width="1.02" height="1.02"/><rect x="16" y="17" width="1.02" height="1.02"/><rect x="16" y="20" width="1.02" height="1.02"/><rect x="17" y="0" width="1.02" height="1.02"/><rect x="17" y="2" width="1.02" height="1.02"/><rect x="17" y="3" width="1.02" height="1.02"/><rect x="17" y="4" width="1.02" height="1.02"/><rect x="17" y="6" width="1.02" height="1.02"/><rect x="17" y="9" width="1.02" height="1.02"/><rect x="17" y="10" width="1.02" height="1.02"/><rect x="17" y="11" width="1.02" height="1.02"/><rect x="17" y="12" width="1.02" height="1.02"/><rect x="17" y="15" width="1.02" height="1.02"/><rect x="17" y="16" width="1.02" height="1.02"/><rect x="17" y="17" width="1.02" height="1.02"/><rect x="17" y="19" width="1.02" height="1.02"/><rect x="17" y="20" width="1.02" height="1.02"/><rect x="18" y="0" width="1.02" height="1.02"/><rect x="18" y="2" width="1.02" height="1.02"/><rect x="18" y="3" width="1.02" height="1.02"/><rect x="18" y="4" width="1.02" height="1.02"/><rect x="18" y="6" width="1.02" height="1.02"/><rect x="18" y="9" width="1.02" height="1.02"/><rect x="18" y="10" width="1.02" height="1.02"/><rect x="18" y="11" width="1.02" height="1.02"/><rect x="18" y="13" width="1.02" height="1.02"/><rect x="18" y="14" width="1.02" height="1.02"/><rect x="18" y="15" width="1.02" height="1.02"/><rect x="18" y="18" width="1.02" height="1.02"/><rect x="19" y="0" width="1.02" height="1.02"/><rect x="19" y="6" width="1.02" height="1.02"/><rect x="19" y="9" width="1.02" height="1.02"/><rect x="19" y="10" width="1.02" height="1.02"/><rect x="19" y="11" width="1.02" height="1.02"/><rect x="19" y="14" width="1.02" height="1.02"/><rect x="19" y="15" width="1.02" height="1.02"/><rect x="19" y="17" width="1.02" height="1.02"/><rect x="20" y="0" width="1.02" height="1.02"/><rect x="20" y="1" width="1.02" height="1.02"/><rect x="20" y="2" width="1.02" height="1.02"/><rect x="20" y="3" width="1.02" height="1.02"/><rect x="20" y="4" width="1.02" height="1.02"/><rect x="20" y="5" width="1.02" height="1.02"/><rect x="20" y="6" width="1.02" height="1.02"/><rect x="20" y="9" width="1.02" height="1.02"/><rect x="20" y="10" width="1.02" height="1.02"/><rect x="20" y="12" width="1.02" height="1.02"/><rect x="20" y="13" width="1.02" height="1.02"/><rect x="20" y="19" width="1.02" height="1.02"/><rect x="20" y="20" width="1.02" height="1.02"/></g>
+    <text x="380" y="346" text-anchor="middle" fill="#17102B" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="12.5">Escaneie e compre</text>
+    <text x="380" y="361" text-anchor="middle" fill="#6B6086" font-family="Inter,sans-serif" font-size="9.5">ou receba o link</text>
+  </g></g>
+  <!-- retirada / entrega -->
+  <g transform="translate(-42 0)"><g class="fl fl2" filter="url(#sh)">
+    <rect x="8" y="318" width="150" height="80" rx="18" fill="#fff"/>
+    <g font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#17102B">
+      <rect x="20" y="330" width="126" height="26" rx="13" fill="#6D28D9"/>
+      <path d="M33 337h10l1 5h-12zM34 342v7h8v-7" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="52" y="347.5" fill="#fff">Retirada</text>
+      <rect x="20" y="362" width="126" height="26" rx="13" fill="#F5F0FD"/>
+      <path d="M30 372h11v8H30zM41 374h5l3 3v3h-8" fill="none" stroke="#6D28D9" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="55" y="379.5" fill="#6D28D9">Entrega</text>
+    </g>
+  </g></g>
+  <!-- pagamento -->
+  <g transform="translate(-40 0)"><g class="fl fl3" filter="url(#sh)">
+    <rect x="12" y="150" width="140" height="52" rx="16" fill="#fff"/>
+    <circle cx="38" cy="176" r="14" fill="#E4F7EC"/><path d="M31 176l5 5 9-10" fill="none" stroke="#16A34A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="173" fill="#17102B" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="12">Forma de</text>
+    <text x="60" y="187" fill="#17102B" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="12">pagamento</text>
+  </g></g>
+  <!-- novo badge -->
+  <g transform="translate(330 28) rotate(8)"><rect width="92" height="30" rx="15" fill="#F59E0B"/><text x="46" y="20" text-anchor="middle" fill="#17102B" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="13">NOVO ✦</text></g>
+</svg></div>
+      <div class="loja-cap">Ilustração da loja do INOVA.</div>
     </div>
   </div>
 </section>
